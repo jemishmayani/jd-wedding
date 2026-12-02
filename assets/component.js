@@ -151,7 +151,7 @@ class Component extends DCLogic {
       gpLabel: ["Grandson of", "पौत्र", "પૌત્ર"],
       grandparents: ["Smt. Laxmiben Mayani & Sh. Muljibhai Mayani", "श्रीमती लक्ष्मीबेन मयाणी एवं श्री मूलजीभाई मयाणी", "શ્રીમતી લક્ષ્મીબેન મયાણી અને શ્રી મૂળજીભાઈ મયાણી"],
       pLabel: ["Son of", "सुपुत्र", "સુપુત્ર"],
-      parents: ["Smt. Madhuben Mayani & Sh. Ashok Mayani", "श्रीमती मधुबेन मयाणी एवं श्री अशोक मयाणी", "શ્રીમતી મધુબેન મયાણી અને શ્રી અશોક મયાણી"],
+      parents: ["Smt. Madhuben Mayani & Sh. Ashokbhai Mayani", "श्रीमती मधुबेन मयाणी एवं श्री अशोकभाई मयाणी", "શ્રીમતી મધુબેન મયાણી અને શ્રી અશોકભાઈ મયાણી"],
       address: ["D-302, Shakun Residency, Padar Road, Mota Varachha, Surat", "डी-302, शकुन रेजीडेंसी, पेडर रोड, मोटा वराछा, सूरत", "ડી-302, શકુન રેસિડેન્સી, પેડર રોડ, મોટા વરાછા, સુરત"]
     });
     const b = tr({
