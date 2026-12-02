@@ -109,7 +109,9 @@ a{color:#7B2431}a:hover{color:#4A1219}
 @keyframes paintIn{from{clip-path:circle(12% at 50% 40%);opacity:0.5}to{clip-path:circle(85% at 50% 45%);opacity:1}}
 
 /* ---- opening gate ---- */
-html:has(.gate:not(.opening)){overflow:hidden}
+html:has(.gate:not(.opening):not(.gone)){overflow:hidden}
+.gate.gone{display:none}
+.gate-wait .rise{animation-play-state:paused}
 .topbar{z-index:95 !important}
 .gate{position:fixed;inset:0;z-index:90;perspective:1800px;overflow:hidden;background:#3A0D16}
 .door{position:absolute;top:0;bottom:0;width:50%;background:#7B2431;background-image:radial-gradient(circle at 50% 42%,rgba(226,201,143,0.18),transparent 55%),repeating-linear-gradient(90deg,rgba(0,0,0,0.05) 0 2px,transparent 2px 9px);transition:transform 1.6s cubic-bezier(.7,0,.25,1);backface-visibility:hidden;box-shadow:inset 0 0 60px rgba(0,0,0,0.35)}

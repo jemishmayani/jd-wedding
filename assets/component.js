@@ -237,7 +237,7 @@ class Component extends DCLogic {
       pdf: cardsBase ? cardsBase + "invite-" + side + "-" + lang + ".pdf" : "#share",
       pngName: cname + "-Wedding-Invitation.jpg", pdfName: cname + "-Wedding-Invitation.pdf" };
     const gateOn = this.props.gate !== false && st.gate !== "open";
-    return { gateShown: gateOn, gateClass: st.gate === "opening" ? "opening" : "",
+    return { gateShown: gateOn, gateMounted: this.props.gate !== false, gateWait: (this.props.gate !== false && st.gate === "closed") ? "gate-wait" : "", gateClass: st.gate === "opening" ? "opening" : (st.gate === "open" ? "gone" : ""),
       openGate: () => { if (this.state.gate !== "closed") return; this.setState({ gate: "opening" }); this.playMusic(); try { window.sessionStorage.setItem("jd-gate", "1"); } catch (e) {} this.t3 = setTimeout(() => this.setState({ gate: "open" }), 1750); },
       musicOn: !!st.music, musicOff: !st.music, musicPressed: st.music ? "true" : "false",
       toggleMusic: () => { if (this.state.music) this.pauseMusic(); else this.playMusic(); },
