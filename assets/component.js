@@ -135,7 +135,7 @@ class Component extends DCLogic {
       tip: ["Tip", "सुझाव", "સૂચન"],
       venueLabel: ["Wedding venue", "विवाह स्थल", "લગ્ન સ્થળ"],
       venueName: ["Krushna Kunj Farm", "कृष्णा कुंज फार्म", "કૃષ્ણા કુંજ ફાર્મ"],
-      venueAddr: ["Opp. P P Savani School, Utran, Surat, Gujarat", "पी. पी. सवाणी स्कूल के सामने, उत्राण, सूरत, गुजरात", "પી. પી. સવાણી સ્કૂલની સામે, ઉત્રાણ, સુરત, ગુજરાત"],
+      venueAddr: ["Opp. P P Savani School, Abrama Road, Surat", "पी. पी. सवाणी स्कूल के सामने, अबरामा रोड, सूरत", "પી. પી. સવાણી સ્કૂલની સામે, અબ્રામા રોડ, સુરત"],
       mapBtn: ["Open in Google Maps", "गूगल मैप्स पर देखें", "ગૂગલ મેપ્સમાં જુઓ"],
       byAir: ["By air", "हवाई मार्ग", "હવાઈ માર્ગે"],
       airport: ["Surat International Airport (STV)", "सूरत अंतरराष्ट्रीय हवाई अड्डा (STV)", "સુરત આંતરરાષ્ટ્રીય હવાઈમથક (STV)"],
@@ -163,7 +163,7 @@ class Component extends DCLogic {
       parents: ["Smt. Poonam Asthana & Sh. Alok Asthana", "श्रीमती पूनम अस्थाना एवं श्री आलोक अस्थाना", "શ્રીમતી પૂનમ અસ્થાના અને શ્રી આલોક અસ્થાના"],
       address: ["541/1, Sainik Colony, 4th Lane, Roorkee", "541/1, सैनिक कॉलोनी, चौथी गली, रुड़की", "541/1, સૈનિક કોલોની, ચોથી ગલી, રૂડકી"]
     });
-    const place = "Krushna Kunj Farm, Opp. P P Savani School, Utran, Surat";
+    const place = "Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat";
     const iso = (z) => z.slice(0, 4) + "-" + z.slice(4, 6) + "-" + z.slice(6, 8) + "T" + z.slice(9, 11) + ":" + z.slice(11, 13) + ":00Z";
     const cal = (title, start, end, details) => ({
       gcal: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title + " — " + coupleEn + "'s Wedding") + "&dates=" + start + "/" + end + "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(place) + "&ctz=Asia/Kolkata",
@@ -207,7 +207,7 @@ class Component extends DCLogic {
     const L3 = [["en", "English"], ["hi", "हिन्दी"], ["gu", "ગુજરાતી"]];
     const idx = Math.max(0, L3.findIndex((p) => p[0] === target));
     const langs = L3.map((p) => ({ code: p[0], label: p[1], on: p[0] === target, off: p[0] !== target, pick: () => this.pickLang(p[0]) }));
-    const all = cal("All ceremonies", "20270123T033000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mehendi 9:00 AM · Lunch 11:30 AM · Ganesh Pujan 2:00 PM · Sangeet Sandhya 7:00 PM · Dinner 7:00 PM.\n\nSunday 24 Jan 2027: Haldi 9:00 AM · Lunch 11:30 AM · Barat 6:30 PM · Dinner 7:00 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Utran, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
+    const all = cal("All ceremonies", "20270123T033000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mehendi 9:00 AM · Lunch 11:30 AM · Ganesh Pujan 2:00 PM · Sangeet Sandhya 7:00 PM · Dinner 7:00 PM.\n\nSunday 24 Jan 2027: Haldi 9:00 AM · Lunch 11:30 AM · Barat 6:30 PM · Dinner 7:00 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
     const links = (typeof window !== "undefined" && window.SITE_LINKS) || null;
     const sides = [["bride", t.brideSide], ["groom", t.groomSide]].map((p) => ({ code: p[0], label: p[1], on: p[0] === side, off: p[0] !== side,
       href: links ? links[p[0]] + "?lang=" + lang : "#home",
