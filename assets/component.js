@@ -135,7 +135,7 @@ class Component extends DCLogic {
       tip: ["Tip", "सुझाव", "સૂચન"],
       venueLabel: ["Wedding venue", "विवाह स्थल", "લગ્ન સ્થળ"],
       venueName: ["Krushna Kunj Farm", "कृष्णा कुंज फार्म", "કૃષ્ણા કુંજ ફાર્મ"],
-      venueAddr: ["Opp. P P Savani School, Abrama Road, Surat", "पी. पी. सवाणी स्कूल के सामने, अबरामा रोड, सूरत", "પી. પી. સવાણી સ્કૂલની સામે, અબ્રામા રોડ, સુરત"],
+      venueAddr: ["Opp. P P Savani School, Utran, Surat, Gujarat", "पी. पी. सवाणी स्कूल के सामने, उत्राण, सूरत, गुजरात", "પી. પી. સવાણી સ્કૂલની સામે, ઉત્રાણ, સુરત, ગુજરાત"],
       mapBtn: ["Open in Google Maps", "गूगल मैप्स पर देखें", "ગૂગલ મેપ્સમાં જુઓ"],
       byAir: ["By air", "हवाई मार्ग", "હવાઈ માર્ગે"],
       airport: ["Surat International Airport (STV)", "सूरत अंतरराष्ट्रीय हवाई अड्डा (STV)", "સુરત આંતરરાષ્ટ્રીય હવાઈમથક (STV)"],
@@ -151,7 +151,7 @@ class Component extends DCLogic {
       gpLabel: ["Grandson of", "पौत्र", "પૌત્ર"],
       grandparents: ["Smt. Laxmiben Mayani & Sh. Muljibhai Mayani", "श्रीमती लक्ष्मीबेन मयाणी एवं श्री मूलजीभाई मयाणी", "શ્રીમતી લક્ષ્મીબેન મયાણી અને શ્રી મૂળજીભાઈ મયાણી"],
       pLabel: ["Son of", "सुपुत्र", "સુપુત્ર"],
-      parents: ["Smt. Madhuben Mayani & Sh. Ashokbhai Mayani", "श्रीमती मधुबेन मयाणी एवं श्री अशोकभाई मयाणी", "શ્રીમતી મધુબેન મયાણી અને શ્રી અશોકભાઈ મયાણી"],
+      parents: ["Smt. Madhuben Mayani & Sh. Ashok Mayani", "श्रीमती मधुबेन मयाणी एवं श्री अशोक मयाणी", "શ્રીમતી મધુબેન મયાણી અને શ્રી અશોક મયાણી"],
       address: ["D-302, Shakun Residency, Padar Road, Mota Varachha, Surat", "डी-302, शकुन रेजीडेंसी, पेडर रोड, मोटा वराछा, सूरत", "ડી-302, શકુન રેસિડેન્સી, પેડર રોડ, મોટા વરાછા, સુરત"]
     });
     const b = tr({
@@ -163,7 +163,7 @@ class Component extends DCLogic {
       parents: ["Smt. Poonam Asthana & Sh. Alok Asthana", "श्रीमती पूनम अस्थाना एवं श्री आलोक अस्थाना", "શ્રીમતી પૂનમ અસ્થાના અને શ્રી આલોક અસ્થાના"],
       address: ["541/1, Sainik Colony, 4th Lane, Roorkee", "541/1, सैनिक कॉलोनी, चौथी गली, रुड़की", "541/1, સૈનિક કોલોની, ચોથી ગલી, રૂડકી"]
     });
-    const place = "Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat";
+    const place = "Krushna Kunj Farm, Opp. P P Savani School, Utran, Surat";
     const iso = (z) => z.slice(0, 4) + "-" + z.slice(4, 6) + "-" + z.slice(6, 8) + "T" + z.slice(9, 11) + ":" + z.slice(11, 13) + ":00Z";
     const cal = (title, start, end, details) => ({
       gcal: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title + " — " + coupleEn + "'s Wedding") + "&dates=" + start + "/" + end + "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(place) + "&ctz=Asia/Kolkata",
@@ -182,8 +182,8 @@ class Component extends DCLogic {
       { num: "23", dow: T(["Saturday", "शनिवार", "શનિવાર"]), items: [
         item(["Mehendi", "मेहंदी", "મહેંદી"], tm.am9, { cal: cal("Mehendi", "20270123T033000Z", "20270123T060000Z", "") }),
         item(["Lunch", "दोपहर का भोजन", "બપોરનું ભોજન"], tm.am1130),
-        item(["Ganesh Pujan", "गणेश पूजन", "ગણેશ પૂજન"], tm.pm2, { big: true }),
-        item(["Sangeet Sandhya", "संगीत संध्या", "સંગીત સંધ્યા"], tm.pm7, { big: true }),
+        item(["Mandap", "मंडप", "મંડપ"], tm.pm2, { big: true }),
+        item(["Sangeet", "संगीत", "સંગીત"], tm.pm7, { big: true }),
         item(["Dinner", "रात्रि भोजन", "રાત્રિ ભોજન"], tm.pm7)
       ] },
       { num: "24", dow: T(["Sunday", "रविवार", "રવિવાર"]), items: [
@@ -207,7 +207,7 @@ class Component extends DCLogic {
     const L3 = [["en", "English"], ["hi", "हिन्दी"], ["gu", "ગુજરાતી"]];
     const idx = Math.max(0, L3.findIndex((p) => p[0] === target));
     const langs = L3.map((p) => ({ code: p[0], label: p[1], on: p[0] === target, off: p[0] !== target, pick: () => this.pickLang(p[0]) }));
-    const all = cal("All ceremonies", "20270123T033000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mehendi 9:00 AM · Lunch 11:30 AM · Ganesh Pujan 2:00 PM · Sangeet Sandhya 7:00 PM · Dinner 7:00 PM.\n\nSunday 24 Jan 2027: Haldi 9:00 AM · Lunch 11:30 AM · Barat 6:30 PM · Dinner 7:00 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
+    const all = cal("All ceremonies", "20270123T033000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mehendi 9:00 AM · Lunch 11:30 AM · Mandap 2:00 PM · Sangeet 7:00 PM · Dinner 7:00 PM.\n\nSunday 24 Jan 2027: Haldi 9:00 AM · Lunch 11:30 AM · Barat 6:30 PM · Dinner 7:00 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Utran, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
     const links = (typeof window !== "undefined" && window.SITE_LINKS) || null;
     const sides = [["bride", t.brideSide], ["groom", t.groomSide]].map((p) => ({ code: p[0], label: p[1], on: p[0] === side, off: p[0] !== side,
       href: links ? links[p[0]] + "?lang=" + lang : "#home",
@@ -237,7 +237,7 @@ class Component extends DCLogic {
       pdf: cardsBase ? cardsBase + "invite-" + side + "-" + lang + ".pdf" : "#share",
       pngName: cname + "-Wedding-Invitation.jpg", pdfName: cname + "-Wedding-Invitation.pdf" };
     const gateOn = this.props.gate !== false && st.gate !== "open";
-    return { gateShown: gateOn, gateMounted: this.props.gate !== false, gateWait: (this.props.gate !== false && st.gate === "closed") ? "gate-wait" : "", gateClass: st.gate === "opening" ? "opening" : (st.gate === "open" ? "gone" : ""),
+    return { gateShown: gateOn, gateClass: st.gate === "opening" ? "opening" : "",
       openGate: () => { if (this.state.gate !== "closed") return; this.setState({ gate: "opening" }); this.playMusic(); try { window.sessionStorage.setItem("jd-gate", "1"); } catch (e) {} this.t3 = setTimeout(() => this.setState({ gate: "open" }), 1750); },
       musicOn: !!st.music, musicOff: !st.music, musicPressed: st.music ? "true" : "false",
       toggleMusic: () => { if (this.state.music) this.pauseMusic(); else this.playMusic(); },
@@ -246,6 +246,6 @@ class Component extends DCLogic {
       card: card, copyLabel: st.copied ? t.copiedTag : t.copyTag,
       copyTag: () => { const done = () => { this.setState({ copied: true }); setTimeout(() => this.setState({ copied: false }), 1800); };
         try { navigator.clipboard.writeText("#JemishWedsDakshina").then(done, done); } catch (e) { done(); } },
-      gateNamesSrc: GATE_NAMES[lang + (groomFirst ? "-g" : "-b")], swapShown: !!this.state.swapping, swapCls: this.state.swapping || "idle", waveCls: this.state.waving ? "" : "idle", swapLabel: this.state.swapLabel, sideIdx: (this.state.pendingSide || side) === "bride" ? 0 : 1, sides: sides, n1: n1, n2: n2, f1: f1, f2: f2, langIdx: idx, waving: this.state.waving, waveLabel: L3[idx][1], all: all, lang: lang, t: t, g: g, b: b, days: days, contacts: contacts, langs: langs };
+      gateNamesSrc: GATE_NAMES[lang + (groomFirst ? "-g" : "-b")], swapShown: !!this.state.swapping, swapCls: this.state.swapping || "", swapLabel: this.state.swapLabel, sideIdx: (this.state.pendingSide || side) === "bride" ? 0 : 1, sides: sides, n1: n1, n2: n2, f1: f1, f2: f2, langIdx: idx, waving: this.state.waving, waveLabel: L3[idx][1], all: all, lang: lang, t: t, g: g, b: b, days: days, contacts: contacts, langs: langs };
   }
 }

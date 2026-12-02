@@ -18,7 +18,7 @@ Add `?lang=hi` or `?lang=gu` to open in Hindi or Gujarati, e.g. `/groom/?lang=gu
 2. Click **uploading an existing file** and drag in **everything inside this folder**
    (`index.html`, `README.md`, and the `assets`, `bride`, `groom` folders). Click **Commit changes**.
 3. **Settings → Pages** → *Source:* **Deploy from a branch** → *Branch:* **main**, folder **/ (root)** → **Save**.
-4. After 1–2 minutes your site is live at `https://jemishmayani.github.io/jd-wedding/`.
+4. After 1–2 minutes your site is live at `https://YOUR-USERNAME.github.io/wedding/`.
 
 ## Make the WhatsApp preview work (important)
 
