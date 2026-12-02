@@ -24,7 +24,7 @@ Add `?lang=hi` or `?lang=gu` to open in Hindi or Gujarati, e.g. `/groom/?lang=gu
 
 WhatsApp needs the full web address of the preview picture. This package currently uses:
 
-`https://YOUR-USERNAME.github.io/wedding`
+`https://jemishmayani.github.io/jd-wedding`
 
 If that isn't your real address, edit these three files on GitHub (pencil icon) and replace that text
 with your real address (for example `https://priya123.github.io/wedding`):
