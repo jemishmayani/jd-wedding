@@ -246,6 +246,6 @@ class Component extends DCLogic {
       card: card, copyLabel: st.copied ? t.copiedTag : t.copyTag,
       copyTag: () => { const done = () => { this.setState({ copied: true }); setTimeout(() => this.setState({ copied: false }), 1800); };
         try { navigator.clipboard.writeText("#JemishWedsDakshina").then(done, done); } catch (e) { done(); } },
-      gateNamesSrc: GATE_NAMES[lang + (groomFirst ? "-g" : "-b")], swapShown: !!this.state.swapping, swapCls: this.state.swapping || "", swapLabel: this.state.swapLabel, sideIdx: (this.state.pendingSide || side) === "bride" ? 0 : 1, sides: sides, n1: n1, n2: n2, f1: f1, f2: f2, langIdx: idx, waving: this.state.waving, waveLabel: L3[idx][1], all: all, lang: lang, t: t, g: g, b: b, days: days, contacts: contacts, langs: langs };
+      gateNamesSrc: GATE_NAMES[lang + (groomFirst ? "-g" : "-b")], swapShown: !!this.state.swapping, swapCls: this.state.swapping || "idle", waveCls: this.state.waving ? "" : "idle", swapLabel: this.state.swapLabel, sideIdx: (this.state.pendingSide || side) === "bride" ? 0 : 1, sides: sides, n1: n1, n2: n2, f1: f1, f2: f2, langIdx: idx, waving: this.state.waving, waveLabel: L3[idx][1], all: all, lang: lang, t: t, g: g, b: b, days: days, contacts: contacts, langs: langs };
   }
 }
