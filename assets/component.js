@@ -180,15 +180,10 @@ class Component extends DCLogic {
     };
     const days = [
       { num: "23", dow: T(["Saturday", "शनिवार", "શનિવાર"]), items: [
-        item(["Mehendi", "मेहंदी", "મહેંદી"], tm.am9, { cal: cal("Mehendi", "20270123T033000Z", "20270123T060000Z", "") }),
-        item(["Lunch", "दोपहर का भोजन", "બપોરનું ભોજન"], tm.am1130),
         item(["Mandap", "मंडप", "મંડપ"], tm.pm2, { big: true }),
-        item(["Dinner", "रात्रि भोजन", "રાત્રિ ભોજન"], tm.pm7),
         item(["Raas Garba", "रास गरबा", "રાસ ગરબા"], tm.pm8, { big: true })
       ] },
       { num: "24", dow: T(["Sunday", "रविवार", "રવિવાર"]), items: [
-        item(["Haldi", "हल्दी", "પીઠી (હલ્દી)"], tm.am9, { cal: cal("Haldi", "20270124T033000Z", "20270124T060000Z", "") }),
-        item(["Lunch", "दोपहर का भोजन", "બપોરનું ભોજન"], tm.am1130),
         item(["Barat", "बारात", "વરયાત્રા"], tm.pm430, { big: true }),
         item(["Dinner", "रात्रि भोजन", "રાત્રિ ભોજન"], tm.pm630),
         item(["Hast Melap", "हस्तमिलाप", "હસ્તમેળાપ"], tm.pm730, { big: true })
@@ -208,7 +203,7 @@ class Component extends DCLogic {
     const L3 = [["en", "English"], ["hi", "हिन्दी"], ["gu", "ગુજરાતી"]];
     const idx = Math.max(0, L3.findIndex((p) => p[0] === target));
     const langs = L3.map((p) => ({ code: p[0], label: p[1], on: p[0] === target, off: p[0] !== target, pick: () => this.pickLang(p[0]) }));
-    const all = cal("All ceremonies", "20270123T033000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mehendi 9:00 AM · Lunch 11:30 AM · Mandap 2:00 PM · Dinner 7:00 PM · Raas Garba 8:00 PM.\n\nSunday 24 Jan 2027: Haldi 9:00 AM · Lunch 11:30 AM · Barat (Var Yatra) 4:30 PM · Dinner 6:30 PM · Hast Melap 7:30 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
+    const all = cal("All ceremonies", "20270123T083000Z", "20270124T193000Z", "Saturday 23 Jan 2027: Mandap 2:00 PM · Raas Garba 8:00 PM.\n\nSunday 24 Jan 2027: Barat (Var Yatra) 4:30 PM · Dinner 6:30 PM · Hast Melap 7:30 PM.\n\nVenue: Krushna Kunj Farm, Opp. P P Savani School, Abrama Road, Surat — https://maps.app.goo.gl/ERohoA82NiohJJFXA");
     const links = (typeof window !== "undefined" && window.SITE_LINKS) || null;
     const sides = [["bride", t.brideSide], ["groom", t.groomSide]].map((p) => ({ code: p[0], label: p[1], on: p[0] === side, off: p[0] !== side,
       href: links ? links[p[0]] + "?lang=" + lang : "#home",
